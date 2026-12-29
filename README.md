@@ -1,52 +1,51 @@
 # Fresta
 
-Um navegador leve para abrir sites de hoje no Nintendo DSi. Feito no Brasil.
+**English** · [Português](README.pt-BR.md)
 
-<img src="telas/jogando.gif" alt="Fresta em funcionamento" width="256">
+A lightweight browser that opens today's websites on a Nintendo DSi. A homebrew web browser for Nintendo DSi, made in Brazil, free to download.
 
-**[Baixar a versão 0.5](https://github.com/aadedavid/fresta-dsi/releases/latest)** · [Ver o vídeo](video.mp4)
+<img src="telas/jogando.gif" alt="Fresta running" width="256">
+
+**[Download version 0.5](https://github.com/aadedavid/fresta-dsi/releases/latest)** · [Watch the video](press/fresta-trailer.mp4) · [Page on aadedavid.com](https://aadedavid.com/en/games/fresta)
 
 | | | | |
 |---|---|---|---|
-| ![Tela 1](telas/tela-1.png) | ![Tela 2](telas/tela-2.png) | ![Tela 3](telas/tela-3.png) | ![Tela 4](telas/tela-4.png) |
+| ![Screenshot 1](telas/tela-1.png) | ![Screenshot 2](telas/tela-2.png) | ![Screenshot 3](telas/tela-3.png) | ![Screenshot 4](telas/tela-4.png) |
 
-> **Versão de teste.** A 0.5 rodou no simulador e ainda não foi testada no console.
+> **Test version.** 0.5 ran in the simulator and has not been tested on a console yet.
 
-- Abre páginas em HTTPS, com teclado na tela, favoritos e índice da página.
-- Entende HTML e CSS atuais e parte do JavaScript moderno, no modo de 16 MB.
-- **Melhor para ler:** Wikipédia, documentação, notícias e busca pelo DuckDuckGo.
-- **Não funciona:** vídeo, redes sociais e sites de chat com IA.
-- Sites pesados abrem mais rápido com o JavaScript desligado e sem imagens. As duas opções estão no menu START.
+> The app is in Brazilian Portuguese. There is no English version yet. If you want one, say so in [Issues](https://github.com/aadedavid/fresta-dsi/issues).
 
-**Segurança:** é um projeto caseiro. Não use para banco, compras nem contas importantes. O Fresta não coleta nem envia dados de uso para nós.
+- **HTTPS pages:** with an on-screen keyboard, bookmarks and a page index.
+- **Modern HTML and CSS:** plus part of modern JavaScript, in 16 MB mode.
+- **Best for reading:** Wikipedia, documentation, news and DuckDuckGo search.
+- **Does not work:** video, social networks and AI chat sites.
+- **Heavy sites:** open faster with JavaScript and images turned off. Both options are in the START menu.
+
+**Security:** this is a home-made project. Do not use it for banking, shopping or important accounts. Fresta does not collect usage data or send it to us.
 
 ## Wi-Fi
-Use o DSi em modo DSi, com rede WPA2 (AES) em 2,4 GHz, configurada em **Configuração avançada** (conexões 4, 5 ou 6). A rede só com WPA antigo não funciona.
+Run the console in DSi mode, on a WPA2 (AES) network at 2.4 GHz, set up under **Advanced Setup** (connections 4, 5 or 6). WPA-only networks do not work.
 
-## Controles
-| Botão | Ação |
+## Controls
+| Button | Action |
 |---|---|
-| Caneta | Arrastar para ler, tocar para abrir |
+| Stylus | Drag to read, tap to open |
 | START | Menu |
-| SELECT | Início e favoritos |
-| L + R + START + SELECT | Fechar |
+| SELECT | Home and bookmarks |
+| L + R + START + SELECT | Close |
 
-## Como abrir
-1. Baixe o arquivo `Fresta.nds`.
-2. No console, copie para o cartão de memória e abra pelo cartucho ou pelo TWiLight Menu++. No computador, abra no emulador melonDS.
-3. Deu problema? Conte em [Issues](https://github.com/aadedavid/fresta-dsi/issues), com o modelo do console e uma foto da tela.
+## How to run it
+1. Download `Fresta.nds` from the [latest release](https://github.com/aadedavid/fresta-dsi/releases/latest).
+2. On a console, copy it to the SD card and open it from a flashcard or TWiLight Menu++. On a computer, open it in the melonDS emulator.
+3. Something wrong? Tell us in [Issues](https://github.com/aadedavid/fresta-dsi/issues), with your console model and a photo of the screen.
 
-As telas e o vídeo foram gravados em emulador, sem som.
+Screenshots and video were recorded in an emulator, without sound.
 
-## Idioma
-O aplicativo está em português do Brasil. Precisa de uma versão em inglês? Fale com o desenvolvedor.
+## Credits
+**@aadedavid** ([GitHub](https://github.com/aadedavid), [aadedavid.com](https://aadedavid.com)) and **@mattnozome**. Made with help from AI (Claude, by Anthropic) for code, art and text.
 
-*This app is in Brazilian Portuguese. If you need an English version, please contact the developer at [aadedavid.com](https://aadedavid.com).*
+## License
+Free to download, use and share unmodified. It may not be sold. The source code is not published. Third-party components keep their own licenses, listed in [LICENCAS-DE-TERCEIROS.txt](LICENCAS-DE-TERCEIROS.txt).
 
-## Quem fez
-**@aadedavid** ([GitHub](https://github.com/aadedavid), [aadedavid.com](https://aadedavid.com)) e **@mattnozome**. Feito com ajuda de IA (Claude, da Anthropic) no código, na arte e nos textos.
-
-## Uso
-Grátis para baixar, usar e compartilhar sem alterações. Não pode ser vendido. O código-fonte não está publicado. Os componentes de terceiros seguem as próprias licenças, em [LICENCAS-DE-TERCEIROS.txt](LICENCAS-DE-TERCEIROS.txt).
-
-Projeto independente, feito por fãs do console. Não tem ligação com a Nintendo.
+Independent project by fans of the console. Not affiliated with, endorsed by or sponsored by Nintendo.
